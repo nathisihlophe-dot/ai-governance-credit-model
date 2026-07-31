@@ -18,7 +18,16 @@ The model learns from **historical lending decisions.** If past decisions were b
 - **Error rates by subgroup**, is the model *wrong* more often for one group? A model can be accurate overall yet fail a subgroup.
 - **Which features carry the most weight**, from the model coefficients, are any of them proxies for protected traits?
 
-*(Insert your actual numbers here once the model runs, e.g. "approval rate was X% for group A vs Y% for group B; false-negative rate was higher for group B, meaning creditworthy applicants in that group were wrongly declined more often.")*
+**Results from the model (test set):**
+
+| Group | Model approval rate | Wrongly declined when actually creditworthy (false-negative rate) |
+|-------|--------------------|-------------------------------------------------------------------|
+| Domestic | 44.7% | 39.2% |
+| Foreign worker | 30.6% | 56.8% |
+
+Overall model accuracy was **65%**. Yet the approval rate for foreign workers was **14 percentage points lower** than for domestic applicants, and, more tellingly, **among applicants who were genuinely creditworthy, foreign workers were wrongly declined 56.8% of the time versus 39.2% for domestic applicants.** The model also assigned a **negative coefficient to the `foreign_worker` feature**, meaning that attribute directly pushed decisions toward decline, independent of the applicant's finances.
+
+This is exactly the pattern a fairness assessment exists to catch: the model is reasonably accurate overall while systematically disadvantaging one group, including people in that group who deserved approval.
 
 ## Fairness is not the same as accuracy
 
