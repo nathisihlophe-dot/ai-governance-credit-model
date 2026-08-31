@@ -35,4 +35,4 @@ Annex III of the AI Act lists as high-risk the use of AI systems intended to **e
 
 ## Outcome
 
-The system is high-risk; deployment requires the obligations above to be met and evidenced. This pack is designed to align with them. Where the model is used to make a **fully automated** decision about a person, the GDPR Article 22 safeguards also apply, see the GDPR analysis (02).
+The system is high-risk; deployment requires the obligations above to be met and evidenced. This pack is designed to align with them. Where the model is used to make a fully automated decision about a person, GDPR Article 22 safeguards also apply. See the GDPR analysis (02).
