@@ -1,6 +1,6 @@
-# 03, Bias & Fairness Assessment
+# 03. Bias & Fairness Assessment
 
-**Framework:** AI Act data-governance & non-discrimination obligations; GDPR fairness principle. *This is where the technical and the governance halves meet, and where most privacy people can't follow. It's the differentiator.*
+**Framework:** AI Act data-governance & non-discrimination obligations; GDPR fairness principle. *This is where the technical and the governance halves meet, It's the differentiator.*
 
 ## Why a credit model can be biased
 
