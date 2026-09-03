@@ -1,4 +1,4 @@
-# 05, Human Oversight Plan
+# 05. Human Oversight Plan
 
 **Framework:** AI Act Article 14 (human oversight for high-risk systems); GDPR Art. 22 (right to human intervention). *Alignment analysis.*
 
