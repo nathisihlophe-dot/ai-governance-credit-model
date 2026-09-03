@@ -1,6 +1,6 @@
 # AI Governance Case Study, Credit Approval Model
 
-**A worked AI-governance portfolio project.** It takes a real (small) machine-learning model that predicts credit approval, and wraps it in the governance an organisation would need to deploy it responsibly under the **EU AI Act** and **GDPR**: risk classification, bias assessment, transparency, human oversight, monitoring, and an AI governance register.
+**An end-to-end AI-governance portfolio project.** It takes a real (small) machine-learning model that predicts credit approval, and wraps it in the governance an organisation would need to deploy it responsibly under the **EU AI Act** and **GDPR**: risk classification, bias assessment, transparency, human oversight, monitoring, and an AI governance register.
 
 > **Note.** The model is built on a public, synthetic/anonymised dataset, no real applicants' data. The point of the project is not a state-of-the-art model; it is to demonstrate the ability to build an AI system and then govern it end-to-end.
 
