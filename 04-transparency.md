@@ -1,4 +1,4 @@
-# 04, Transparency Assessment
+# 04. Transparency Assessment
 
 **Framework:** AI Act transparency obligations; GDPR Art. 13–14 and the "meaningful information about the logic" requirement. *Alignment analysis.*
 
