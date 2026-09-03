@@ -1,4 +1,4 @@
-# 02, GDPR Analysis
+# 02. GDPR Analysis
 
 **Framework:** GDPR. *Alignment analysis, not a compliance determination.*
 
