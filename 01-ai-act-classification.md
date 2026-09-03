@@ -1,4 +1,4 @@
-# 01, EU AI Act Risk Classification
+# 01. EU AI Act Risk Classification
 
 **Framework:** EU AI Act (Regulation (EU) 2024/1689). *This is an alignment analysis, not a formal conformity determination.*
 
