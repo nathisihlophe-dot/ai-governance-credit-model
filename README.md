@@ -44,4 +44,4 @@ It lets the organisation deploy the model **confidently and defensibly**, catchi
 
 ---
 
-*Author: Nathi Sihlophe, AI governance portfolio. The model code lives in `/model` and is my own work.*
+
